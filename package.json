@@ -36,10 +36,11 @@
   "overrides": {
     "deepmerge": "npm:clsx@2.1.1",
     "katex": "0.19.1",
-    "minimatch": "11.0.3",
+    "minimatch": "11.0.10",
     "serialize-javascript": "7.1.4",
     "tinypool": "2.1.2",
-    "uuid": "14.0.2"
+    "uuid": "14.0.2",
+    "websocket-driver": "0.8.3"
   },
   "devEngines": {
     "packageManager": {
